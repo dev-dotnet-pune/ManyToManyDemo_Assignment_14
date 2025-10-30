@@ -1,0 +1,6 @@
+@ManyToManyDemo_Assignment_14_HostAddress = http://localhost:5182
+
+GET {{ManyToManyDemo_Assignment_14_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
